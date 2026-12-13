@@ -1,0 +1,1 @@
+A feature that targets the default branch directly (demo scenario S08).
